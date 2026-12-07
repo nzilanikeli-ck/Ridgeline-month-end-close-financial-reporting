@@ -110,6 +110,10 @@ This is a fictional company and a simulated accounting exercise developed for pr
 
 The exercise uses simplified manufacturing costing assumptions and selected accounting policies to demonstrate practical month-end close procedures. It is not an actual company financial report.
 
+ Project Files
+
+- [Download the Excel Workbook](Ridgeline_October_2026_Month_End_Close.xlsx)
+
 ---
 
 **Project focus:** Demonstrating practical financial accounting, month-end close execution, financial reporting and analytical capabilities.
