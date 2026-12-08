@@ -104,16 +104,31 @@ The workbook includes supporting schedules for:
 - Reconciliation Summary
 - Financial Statements and Budget Variance Analysis
 
- Important Notes
+ Project Files
+ 
+[Download the Excel Workbook](Ridgeline_October_2026_Month_End_Close.xlsx)
+
+Project Screenshots
+
+1. Adjusting Journal Entries
+![Adjusting Journal Entries](./Adjusting%20Entries.png)
+
+2. Balance Sheet
+![Balance Sheet](./Balance%20Sheet%20Statement%20.png)
+
+3. Cash Flow Statement
+![Cash Flow Statement](./Cashflow%20Statement.png)
+
+4. Profit & Loss and Budget Variance Analysis
+![P&L and Budget Variance](./P%26L%2C%20Budget%20Variance%20Analysis%20.png)
+
+5. Reconciliation Summary
+![Reconciliation Summary](./Reconciliation%20Summary.png)
+---
+
+Project focus: Demonstrating practical financial accounting, month-end close execution, financial reporting and analytical capabilities.
+Important Notes
 
 This is a fictional company and a simulated accounting exercise developed for professional portfolio purposes. All company names, transactions, balances and supporting data are illustrative.
 
 The exercise uses simplified manufacturing costing assumptions and selected accounting policies to demonstrate practical month-end close procedures. It is not an actual company financial report.
-
- Project Files
-
-- [Download the Excel Workbook](Ridgeline_October_2026_Month_End_Close.xlsx)
-
----
-
-**Project focus:** Demonstrating practical financial accounting, month-end close execution, financial reporting and analytical capabilities.
